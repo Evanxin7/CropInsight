@@ -1,5 +1,13 @@
 # CropInsight
 
+## v0.1.4 / 版本 0.1.4
+
+Fixed the Simplified Chinese Freshwater label for Ginger Island West and added three English location labels. Gameplay is unchanged.
+
+修复姜岛西部鱼讯面板中 Freshwater 未翻译的问题，中文显示为“姜岛西部 - 淡水”；补齐三个英文地点名称。游戏逻辑不变。
+
+[Download v0.1.4 / 下载 0.1.4](https://github.com/Evanxin7/CropInsight/releases/tag/v0.1.4)
+
 **CropInsight** is a Stardew Valley SMAPI mod that puts crop status, daily weather tips, and fishing information in a compact HUD panel.
 
 > Check your crops at a glance, plan around today's weather, and find today's fish without leaving the farm.
