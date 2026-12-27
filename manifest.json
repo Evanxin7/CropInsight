@@ -1,0 +1,9 @@
+{
+  "Name": "CropInsight",
+  "Author": "Evanxin7",
+  "Version": "%ProjectVersion%",
+  "Description": "Displays crop and processing countdowns, daily weather tips, and fish availability.",
+  "UniqueID": "CropInsight.CropInsight",
+  "EntryDll": "CropInsight.dll",
+  "MinimumApiVersion": "4.2.1"
+}
