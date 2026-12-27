@@ -98,5 +98,9 @@
   "location.Town": "Pelican Town",
   "location.Forest": "Cindersap Forest",
   "location.Desert": "Calico Desert",
-  "weather.snow.caution": "Check whether outdoor crops can survive winter."
+  "weather.snow.caution": "Check whether outdoor crops can survive winter.",
+  "location.FishingGame": "Fishing Minigame",
+  "location.Caldera": "Volcano Caldera",
+  "location.BugLand": "Mutant Bug Lair",
+  "area.Freshwater": "Freshwater"
 }
