@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>CropInsight</RootNamespace>
     <AssemblyName>CropInsight</AssemblyName>
-    <Version>0.1.3</Version>
+    <Version>0.1.4</Version>
     <EnableModDeploy>true</EnableModDeploy>
     <EnableModZip>false</EnableModZip>
     <EnableGameDebugging>false</EnableGameDebugging>
